@@ -1,0 +1,38 @@
+# Dicionário de sinais em Libras
+sinais = {
+    "água": "💧 (mão em formato de letra "L", posicionando o polegar no queixo e movendo o dedo indicador para cima e para baixo, simulando o líquido)",
+    "casa": "🏠 (apresentando um telhado com as duas mãos abertas, dedos juntos e pontas dos dedos se tocando, formando um triângulo no ar)",
+    "feliz": "😊 (utilize ambas as mãos com a configuração em "F", movendo-as simultaneamente para baixo ou de forma sinuosa a partir da altura do peito)",
+    "comer": "🍽️ (mão em configuração de "garra" (dedos unidos e curvados), trazendo-a em direção à boca duas ou três vezes, simulando o gesto de levar comida)",
+    "amigo": "🤝 (mão aberta, dedos unidos e palma voltada para cima, batendo levemente no peito)",
+    "obrigado": "🙏 (toque a ponta dos dedos na testa (ou testa e queixo) e mova a mão para frente em direção à pessoa, frequentemente acompanhado de um leve aceno de cabeça.)",
+    "oi": "👋 (Faça o sinal da letra O movimentando a mão de dentro para fora enquanto sobe o dedo mínimo)"
+}
+
+while True:
+    print("\n=== Libras Fácil ===")
+    print("1 - Ver sinais")
+    print("2 - Buscar sinal")
+    print("0 - Sair")
+
+    opcao = input("Escolha: ")
+
+    if opcao == "1":
+        print("\nSinais em Libras:")
+        for palavra, descricao in sinais.items():
+            print(f"- {palavra}: {descricao}")
+
+    elif opcao == "2":
+        busca = input("Digite uma palavra: ").lower()
+
+        if busca in sinais:
+            print(f"\n{busca}: {sinais[busca]}")
+        else:
+            print("\nSinal não encontrado.")
+
+    elif opcao == "0":
+        print("Encerrando...")
+        break
+
+    else:
+        print("Opção inválida!")
